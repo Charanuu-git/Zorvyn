@@ -1,6 +1,6 @@
 # Zorvyn Finance Dashboard
 
-Zorvyn Finance Dashboard (formerly Obsidian Pulse) is a modern, responsive, and interactive financial management interface, designed to provide comprehensive insights and seamless transaction management.
+Zorvyn Finance Dashboard is a modern, responsive, and interactive financial management interface, designed to provide comprehensive insights and seamless transaction management.
 
 ## Features
 
